@@ -21,6 +21,6 @@ A simple and fast link saver app. Save any link you find interesting and access 
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/savr.git
+git clone https://github.com/sarleykyts/savr.git
 cd savr
 npm install
